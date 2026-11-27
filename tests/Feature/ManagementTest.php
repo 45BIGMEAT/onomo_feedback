@@ -37,7 +37,7 @@ class ManagementTest extends TestCase
         return FeedbackSubmission::create($over + [
             'reference' => 'FB-'.strtoupper(substr(md5(uniqid()), 0, 6)), 'restaurant_table_id' => $table->id,
             'type' => 'compliment', 'food_quality' => 5, 'staff_friendliness' => 5, 'staff_responsiveness' => 5,
-            'waiting_time' => 5, 'cleanliness' => 5, 'overall_satisfaction' => 5, 'status' => 'new',
+            'waiting_time' => 5, 'cleanliness' => 5, 'overall_satisfaction' => 5, 'status' => 'new', 'locale' => 'en',
             'guest_name' => 'Secret Guest', 'guest_contact' => 'guest@example.com',
         ]);
     }
